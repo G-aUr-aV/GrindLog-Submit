@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "GrindLog Submit",
+  "version": "1.0",
+  "description": "Submits problem data from LeetCode/Codeforces/Cses etc. to GrindLog.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "notifications"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/api/problems"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "GrindLog Submit"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

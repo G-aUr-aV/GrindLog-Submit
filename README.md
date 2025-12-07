@@ -1,0 +1,46 @@
+# GrindLog Submit Extension
+
+**GrindLog Submit** is a Chrome extension designed to streamline the process of tracking your competitive programming progress. It allows you to submit problem data from LeetCode directly to your local GrindLog server with a single click.
+
+## Features
+
+*   **One-Click Submission:** Easily send problem details (title, URL, platform) to your GrindLog database.
+*   **LeetCode Support:** Currently supports submitting problems from LeetCode.
+*   **Instant Feedback:** Receive desktop notifications upon successful submission.
+
+## Prerequisites
+
+Before using this extension, ensure you have the GrindLog backend server running locally:
+
+*   **Server URL:** `http://localhost:5000`
+*   **Endpoint:** `/api/problems` (POST)
+*   **Payload Format:**
+    ```json
+    {
+      "platform": "LeetCode",
+      "title": "Problem Title",
+      "url": "https://leetcode.com/problems/problem-slug/",
+      "timestamp": "ISO-8601 Timestamp"
+    }
+    ```
+
+## Installation
+
+Since this extension is not yet published on the Chrome Web Store, you need to install it manually:
+
+1.  **Clone or Download** this repository to your local machine.
+2.  Open Google Chrome (or Edge/Brave) and navigate to `chrome://extensions`.
+3.  Enable **Developer mode** in the top right corner.
+4.  Click **Load unpacked**.
+5.  Select the directory containing the extension files (where `manifest.json` is located).
+
+## Usage
+
+1.  Navigate to any LeetCode problem page (e.g., `https://leetcode.com/problems/two-sum/`).
+2.  Click the **GrindLog Submit** icon in your browser toolbar.
+3.  A notification will appear confirming that the problem has been added successfully.
+
+## Future Support
+
+*   **Codeforces:** Support for submitting Codeforces problems is planned.
+*   **CSES:** Support for CSES problem set is coming soon.
