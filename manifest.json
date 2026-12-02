@@ -2,14 +2,14 @@
   "manifest_version": 3,
   "name": "GrindLog Submit",
   "version": "1.0",
-  "description": "Submits problem data from LeetCode/Codeforces/Cses etc. to GrindLog.",
+  "description": "Saves LeetCode problems to a local GrindLog server.",
   "permissions": [
     "activeTab",
     "scripting",
     "notifications"
   ],
   "host_permissions": [
-    "http://localhost:5000/api/problems"
+    "http://localhost:5000/*"
   ],
   "background": {
     "service_worker": "background.js"
