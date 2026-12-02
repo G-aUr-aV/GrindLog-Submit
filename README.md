@@ -10,7 +10,7 @@
 
 ## Prerequisites
 
-Before using this extension, ensure you have the GrindLog backend server running locally:
+Before using this extension, ensure you have the [GrindLog backend server](https://github.com/G-aUr-aV/GrindLog) running locally:
 
 *   **Server URL:** `http://localhost:5000`
 *   **Endpoint:** `/api/problems` (POST)
@@ -38,9 +38,8 @@ Since this extension is not yet published on the Chrome Web Store, you need to i
 
 1.  Navigate to any LeetCode problem page (e.g., `https://leetcode.com/problems/two-sum/`).
 2.  Click the **GrindLog Submit** icon in your browser toolbar.
-3.  A notification will appear confirming that the problem has been added successfully.
+3. Chrome reports whether GrindLog accepted the submission.
 
-## Future Support
+## Verification
 
-*   **Codeforces:** Support for submitting Codeforces problems is planned.
-*   **CSES:** Support for CSES problem set is coming soon.
+Run `node --test` with Node.js 24. The tests use a simulated Chrome API and a synthetic LeetCode problem. To verify the browser integration, load the extension, start GrindLog, and submit a LeetCode problem from Chrome.
