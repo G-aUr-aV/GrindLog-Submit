@@ -1,5 +1,7 @@
 # GrindLog Submit Extension
 
+[![CI](https://github.com/G-aUr-aV/GrindLog-Submit/actions/workflows/ci.yml/badge.svg)](https://github.com/G-aUr-aV/GrindLog-Submit/actions/workflows/ci.yml)
+
 **GrindLog Submit** is a Chrome extension designed to streamline the process of tracking your competitive programming progress. It allows you to submit problem data from LeetCode directly to your local GrindLog server with a single click.
 
 ## Features
